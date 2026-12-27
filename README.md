@@ -126,7 +126,7 @@ OA_BIN=... SERVER_BIN=... tests/integration.sh   # real oa + real server + Postg
 
 To test with an `oa` that is not released yet, put the binary at `.oa-local/oa` and build with `--build-arg OA_SOURCE=local`.
 
-The Dockerfile downloads `oa` from the official release and verifies it against `SHA256SUMS` (`OA_VERSION` build argument). Bump it together with `MinOAVersion` in `plugin.go`.
+The Dockerfile downloads `oa` from the official release and verifies it against `SHA256SUMS` (`OA_VERSION` build argument). It must be at least `MinOAVersion` in `plugin.go`, and may be newer: bump it when the bundled `oa` needs a security fix.
 
 ## Verify a release
 
