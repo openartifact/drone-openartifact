@@ -22,7 +22,7 @@ RUN CGO_ENABLED=0 GOOS=${TARGETOS} GOARCH=${TARGETARCH} \
 FROM --platform=$BUILDPLATFORM docker.io/library/golang:1.27.5-alpine@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa AS oa-release
 ARG TARGETARCH
 # Must be >= the plugin's minimum (MinOAVersion in plugin.go).
-ARG OA_VERSION=0.32.0
+ARG OA_VERSION=0.33.0
 WORKDIR /dl
 RUN set -eu; \
     f="oa_${OA_VERSION}_linux_${TARGETARCH}.tar.gz"; \
